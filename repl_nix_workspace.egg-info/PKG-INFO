@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: repl-nix-workspace
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.11
+Requires-Dist: streamlit>=1.48.1
+Requires-Dist: yt-dlp>=2025.8.22
